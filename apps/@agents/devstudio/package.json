@@ -1,0 +1,16 @@
+{
+  "name": "@agents/devstudio",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "mastra build"
+  },
+  "dependencies": {
+    "@mastra/core": "^1.3.0",
+    "@mastra/loggers": "^1.0.1",
+    "dotenv": "^17.2.4",
+    "hono": "^4.11.9",
+    "pino": "^10.3.1"
+  }
+}
